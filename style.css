@@ -1,0 +1,29 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif}
+body{background:#f7f7f7;color:#222;padding-bottom:60px}
+header{background:#004080;color:white;padding:20px 15px;text-align:center}
+nav{background:#0059b3;padding:10px;display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+nav a{color:white;text-decoration:none;padding:6px 10px;border-radius:4px}
+nav a:hover{background:#004080}
+.container{max-width:1000px;margin:30px auto;padding:0 15px}
+.card{background:white;border-radius:8px;padding:20px;margin-bottom:20px;box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+h1{font-size:24px;margin-bottom:16px}
+h2{font-size:20px;margin-bottom:12px}
+p{line-height:1.7;margin-bottom:12px}
+footer{text-align:center;padding:20px;color:#666;font-size:14px}
+/* 轮播图样式 */
+.slider {
+  width: 100%;
+  max-width: 1000px;
+  margin: 20px auto;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.slider-item {
+  display: none;
+}
+.slider-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
